@@ -5,5 +5,6 @@
 -Außerdem brauchen wir einfache Interaktion zwischen dem Spieler und dem Gegner (collision detection) 
 
   -wenn der Spieler in den Gegner läuft stirbt er
+
   -wenn er auf den Gegner springt, stirbt der Gegner
   
