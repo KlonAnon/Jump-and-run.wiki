@@ -1,0 +1,1 @@
+- Spieler soll nicht aus dem Fenster laufen können
