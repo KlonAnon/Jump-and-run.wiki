@@ -1,1 +1,1 @@
-Welcome to the Jump-and-run wiki!
+We're working on an english version
