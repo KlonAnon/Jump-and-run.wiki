@@ -7,4 +7,5 @@ Then just double click on Game.py (we'll work on an exe file for this)
 * move right: right key -->
 * jumping: space
 * pause: esc
+* exit pause mode: esc
 * exit the game: esc, then enter
